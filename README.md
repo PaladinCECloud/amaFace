@@ -1,4 +1,4 @@
-# connecttool
+# amaFace
 
 A Destination Earth Platform use case.
 
