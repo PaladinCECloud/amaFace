@@ -1,10 +1,10 @@
-# Global Fish Tracking Service (GFTS)
+# technicalNotes
 
 A Destination Earth Platform use case.
 
-![GFTS Jupyter book](https://github.com/destination-earth/DestinE_ESA_GFTS/actions/workflows/deploy.yml/badge.svg)
+![GFTS Jupyter book](https://github.com/destination-earth/technicalNotes/actions/workflows/deploy.yml/badge.svg)
 
-![GFTS Jupyter Hub](https://github.com/destination-earth/DestinE_ESA_GFTS/actions/workflows/deploy-hub.yaml/badge.svg)
+![GFTS Jupyter Hub](https://github.com/destination-earth/technicalNotes/actions/workflows/deploy-hub.yaml/badge.svg)
 
 This repository is the official content repository for the Gloabl FishTracking Service (GFTS), a Destination Earth Platform Use Case procured by ESA.
 
@@ -16,7 +16,7 @@ As a result, the Use Case will help to obtain accurate insights into fish popula
 
 ## Documentation
 
-Documentation can be viewed at [https://destination-earth.github.io/DestinE_ESA_GFTS](https://destination-earth.github.io/DestinE_ESA_GFTS).
+Documentation can be viewed at [https://destination-earth.github.io/technicalNotes](https://destination-earth.github.io/technicalNotes).
 
 <a href="https://w3id.org/ro-id/2edcfa66-0f59-42f4-aa29-1c5681466424"> <img alt="RoHub" src="https://img.shields.io/badge/RoHub-FAIR_Executable_Research_Object-2ea44f?logo=Open+Access&logoColor=blue"></a>
 
@@ -39,18 +39,18 @@ To build this project, ensure you have Python 3 and all the necessary Python pac
 To get a local copy of the GFTS repository, you can clone it on your local computer and/or server:
 
 ```bash
-git clone https://github.com/destination-earth/DestinE_ESA_GFTS.git
+git clone https://github.com/destination-earth/technicalNotes.git
 ```
 
 ### Installation Instructions [local installation]
 
-The sections below explain how to install and run DestinE_ESA_GFTS jupyter notebooks locally from source. We assume you have already cloned the github repository.
+The sections below explain how to install and run technicalNotes jupyter notebooks locally from source. We assume you have already cloned the github repository.
 
-Jupyter notebooks to showcase GFTS are in the `docs` folder and can be run after installing Python and the required packages listed in the [.binder/environment.yml](https://raw.githubusercontent.com/annefou/DestinE_ESA_GFTS/main/.binder/environment.yml) file.
+Jupyter notebooks to showcase GFTS are in the `docs` folder and can be run after installing Python and the required packages listed in the [.binder/environment.yml](https://raw.githubusercontent.com/annefou/technicalNotes/main/.binder/environment.yml) file.
 
 #### Installation with Conda
 
-To install Python, we recommend to install [conda](https://conda.io/projects/conda/en/latest/index.html) or [miniconda](https://docs.anaconda.com/free/miniconda/) and then create a new conda environment using [.binder/environment.yml](https://raw.githubusercontent.com/annefou/DestinE_ESA_GFTS/main/.binder/environment.yml):
+To install Python, we recommend to install [conda](https://conda.io/projects/conda/en/latest/index.html) or [miniconda](https://docs.anaconda.com/free/miniconda/) and then create a new conda environment using [.binder/environment.yml](https://raw.githubusercontent.com/annefou/technicalNotes/main/.binder/environment.yml):
 
 ```bash
 conda env create -f environment.yml
@@ -106,7 +106,7 @@ Then you need to enter your token: it can be found at the bottom of the printout
 
 ### Installation instruction [Deploy GFTS Hub on the cloud]
 
-Instructions on how to build and deploy GFTS hub are described in [./gfts-track-reconstruction/jupyterhub/README.md](https://github.com/destination-earth/DestinE_ESA_GFTS/blob/main/gfts-track-reconstruction/jupyterhub/README.md).
+Instructions on how to build and deploy GFTS hub are described in [./gfts-track-reconstruction/jupyterhub/README.md](https://github.com/destination-earth/technicalNotes/blob/main/gfts-track-reconstruction/jupyterhub/README.md).
 
 The current Jupyterhub deployment is done on OVH cloud operator.
 
@@ -130,17 +130,17 @@ Tho contribute to DestinE Open Source SW collections please refer to [Rule of Pa
 
 DestinE open source community abide to this [Code of Conduct](docs/code_of_conduct.md)## Deployment of GFTS Hub on the cloud
 
-Instructions on how to build and deploy GFTS hub are described in [./gfts-track-reconstruction/jupyterhub/README.md](https://github.com/destination-earth/DestinE_ESA_GFTS/blob/main/gfts-track-reconstruction/jupyterhub/README.md).
+Instructions on how to build and deploy GFTS hub are described in [./gfts-track-reconstruction/jupyterhub/README.md](https://github.com/destination-earth/technicalNotes/blob/main/gfts-track-reconstruction/jupyterhub/README.md).
 
 The current Jupyterhub deployment is done on OVH cloud operator.
 
 ## Feedback
 
-If you have any feedback, please reach out to us by filling an [issue](https://github.com/destination-earth/DestinE_ESA_GFTS/issues/new).
+If you have any feedback, please reach out to us by filling an [issue](https://github.com/destination-earth/technicalNotes/issues/new).
 
 ## Support
 
-For support, please create a Github [issue](https://github.com/destination-earth/DestinE_ESA_GFTS/issues/new).
+For support, please create a Github [issue](https://github.com/destination-earth/technicalNotes/issues/new).
 
 ## Used By
 
@@ -156,11 +156,11 @@ Python, Jupyter Notebooks.
 
 ## Citation
 
-Please refer to the whole course as described in the [CITATION.cff](https://github.com/destination-earth/DestinE_ESA_GFTS/edit/main/CITATION.cff) file
+Please refer to the whole course as described in the [CITATION.cff](https://github.com/destination-earth/technicalNotes/edit/main/CITATION.cff) file
 
 ## License
 
-The content of this repository is made available under the Apache 2.0 license; for more details, see the [LICENSE file](https://github.com/destination-earth/DestinE_ESA_GFTS/blob/main/LICENSE).
+The content of this repository is made available under the Apache 2.0 license; for more details, see the [LICENSE file](https://github.com/destination-earth/technicalNotes/blob/main/LICENSE).
 
 ## Funding
 
